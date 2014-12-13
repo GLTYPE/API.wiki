@@ -46,6 +46,8 @@ firstname - lastname - email : between 1 and 50 characteres
 
 passowrd :  between 8 and 20 characteres
 
+role : 1 = consumer / 2 = food supplier / 3 = gastronomist / 4 = admin
+
 about - picture : not mandatory
 
 
