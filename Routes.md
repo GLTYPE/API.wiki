@@ -128,6 +128,8 @@ app.get('/comments/owner/:id/type/:type', Comment.getCommentByOwnerId);
 app.get('/comments/target/:id/type/:type', Comment.getCommentByTargetId);
 
 
+getCommentByTargetId will return something like that : [{moment},[{comment, user}], user] which is an array where every case contains a moment, an array of comments and the owner user related, and the owner user of the moment. 
+
 
 app.get('/users/:id', User.getUserById);
 
