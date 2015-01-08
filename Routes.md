@@ -30,11 +30,18 @@ PUT to '/receipes/:id' : edit receipe : The same as product without brand
 
 
 
-POST to '/moments' : create moment : name, description, target_id, date
+POST to '/moments' : create moment : name, description, target_id, date, picture
 
-PUT to '/moments/:id' : edit moment : name, description, target_id, date
+PUT to '/moments/:id' : edit moment : name, description, target_id, date, picture
 
-Everything mandatory
+Everything mandatory except the picture
+
+
+POST to '/comments' : create moment : comment, target_id, date, type
+
+PUT to '/comments/:id' : edit moment : description, target_id, date, type
+
+Everything mandatory except the picture
 
 
 
@@ -66,6 +73,8 @@ DELETE to '/products/:id'
 DELETE to '/receipes/:id'
 
 DELETE to '/moments/:id'
+
+DELETE to '/comments/:id'
 
 
 DELETE request just need the token and don't return anything in case of succes (code 204)
@@ -104,6 +113,12 @@ app.get('/moments/:id', Moment.getMomentById);
 app.get('/moments/owner/:id', Moment.getMomentByOwnerId);
 
 app.get('/moments/target/:id', Moment.getMomentByTargetId);
+
+
+app.get('/comments', Comment.getAllComments);
+app.get('/comments/:id', Comment.getCommentById);
+app.get('/comments/owner/:id/type/:type', Comment.getCommentByOwnerId);
+app.get('/comments/target/:id/type/:type', Comment.getCommentByTargetId);
 
 
 
