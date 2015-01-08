@@ -116,8 +116,11 @@ app.get('/moments/target/:id', Moment.getMomentByTargetId);
 
 
 app.get('/comments', Comment.getAllComments);
+
 app.get('/comments/:id', Comment.getCommentById);
+
 app.get('/comments/owner/:id/type/:type', Comment.getCommentByOwnerId);
+
 app.get('/comments/target/:id/type/:type', Comment.getCommentByTargetId);
 
 
