@@ -94,11 +94,13 @@ app.get('/ingredients/:id/values', Ingredient.getIngredientValues);
 
 
 
+
 app.get('/products/:id', Product.getProductById);
 
 app.get('/products/name/:name', Product.getProductByName);
 
 app.get('/products/ingredient/:name', Product.getProductByIngredientName);
+
 
 
 
@@ -108,11 +110,13 @@ app.get('/receipes/name/:name', Receipe.getReceipeByName);
 
 
 
+
 app.get('/moments/:id', Moment.getMomentById);
 
 app.get('/moments/owner/:id', Moment.getMomentByOwnerId);
 
 app.get('/moments/target/:id', Moment.getMomentByTargetId);
+
 
 
 app.get('/comments', Comment.getAllComments);
